@@ -1,0 +1,195 @@
+/* ========== RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* ========== HEADER ========== */
+header {
+  background-color: #000;
+  color: #e31b23;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #e31b23;
+}
+
+header h1 {
+  font-size: 2.5em;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e31b23;
+}
+
+/* ========== FRASE DE JORDAN ========== */
+.frase-jordan {
+  background-color: #1a1a1a;
+  padding: 40px 20px;
+  text-align: center;
+  border-left: 5px solid #e31b23;
+  border-right: 5px solid #e31b23;
+  margin: 40px 0;
+}
+
+.frase-jordan blockquote {
+  font-style: italic;
+  font-size: 1.3em;
+  max-width: 800px;
+  margin: auto;
+  color: #ccc;
+}
+
+.frase-jordan span {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #e31b23;
+}
+
+/* ========== CARRUSEL AUTOMÁTICO (NUEVO) ========== */
+.carrusel {
+  overflow: hidden;
+  width: 100%;
+  background-color: #000;
+  padding: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(227, 27, 35, 0.3);
+  margin: 50px auto;
+  max-width: 900px;
+}
+
+.carrusel h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #e31b23;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.carrusel-track {
+  display: flex;
+  gap: 15px;
+  animation: scroll 20s linear infinite;
+}
+
+.carrusel img {
+  height: 350px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px red;
+  flex-shrink: 0;
+  width: auto;
+}
+
+/* Animación del carrusel */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background-color: #000;
+  color: #999;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  border-top: 4px solid #e31b23;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .frase-jordan blockquote {
+    font-size: 1.1em;
+  }
+
+  .carrusel {
+    max-width: 95%;
+  }
+
+  .carrusel img {
+    height: 220px;
+  }
+
+  .contacto {
+    padding: 40px 20px;
+    max-width: 600px;
+    margin: auto;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+  }
+
+  .contacto h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #e31b23;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  form label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+
+  form input,
+  form textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+  }
+
+  form button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #e31b23;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  form button:hover {
+    background-color: #c62828;
+  }
+}

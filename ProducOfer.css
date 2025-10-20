@@ -1,0 +1,201 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+  background-color: #000;
+  color: #e31b23;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #e31b23;
+}
+
+header h1 {
+  font-size: 2.5em;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e31b23;
+}
+
+/* Sección productos y ofertas */
+main {
+  padding: 40px 20px;
+}
+
+.productos h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2em;
+  color: #e31b23;
+  text-transform: uppercase;
+}
+
+.productos-contenedor {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 10px;
+  scrollbar-width: thin;
+}
+
+.producto {
+  flex: 0 0 auto;
+  width: 230px; /* Ajustado para que quepa la imagen cuadrada + padding */
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(227, 27, 35, 0.3);
+  text-align: center;
+  transition: transform 0.3s;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 0 auto 15px auto;
+  display: block;
+}
+
+.producto h3 {
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: 1.1em;
+}
+
+.producto p {
+  font-size: 1.2em;
+  color: #e31b23;
+  font-weight: bold;
+}
+
+.producto p s {
+  color: #888;
+  font-weight: normal;
+  margin-right: 5px;
+}
+
+/* Footer */
+footer {
+  background-color: #000;
+  color: #999;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  border-top: 4px solid #e31b23;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .productos-contenedor {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .producto {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+
+  .producto img {
+    width: 100%;
+    height: auto;
+  }
+
+  .frase-jordan blockquote {
+    font-size: 1.1em;
+  }
+
+  .contacto {
+    padding: 40px 20px;
+    max-width: 600px;
+    margin: auto;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+  }
+
+  .contacto h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #e31b23;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  form label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+
+  form input,
+  form textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+  }
+
+  form button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #e31b23;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  form button:hover {
+    background-color: #c62828;
+  }
+}
